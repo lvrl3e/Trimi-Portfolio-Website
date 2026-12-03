@@ -1,0 +1,44 @@
+<svg width="1200" height="750" viewBox="0 0 1200 750" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgOx" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a0d0a" />
+      <stop offset="100%" stop-color="#2c1711" />
+    </linearGradient>
+    <radialGradient id="glowRedOx" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c8102e" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#c8102e" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#bgOx)" />
+  <circle cx="930" cy="360" r="320" fill="url(#glowRedOx)" />
+
+  <g opacity="0.08" stroke="#f6ece0">
+    <line x1="0" y1="260" x2="1200" y2="260" stroke-width="1" />
+    <line x1="0" y1="480" x2="1200" y2="480" stroke-width="1" />
+  </g>
+
+  <!-- steaming bowl mark -->
+  <g transform="translate(930,400)">
+    <g fill="none" stroke="#f6ece0" stroke-width="10" stroke-linecap="round" opacity="0.55">
+      <path d="M-70 -110 C -90 -140, -50 -160, -70 -195" />
+      <path d="M0 -115 C -20 -150, 20 -170, 0 -210" />
+      <path d="M70 -110 C 50 -140, 90 -160, 70 -195" />
+    </g>
+    <path d="M-190 -60 L190 -60 C 190 50, 110 120, 0 120 C -110 120, -190 50, -190 -60 Z" fill="#c8102e" />
+    <path d="M-190 -60 L190 -60 C 188 -35, 182 -15, 172 5 L-172 5 C -182 -15, -188 -35, -190 -60 Z" fill="#8f0b21" />
+    <rect x="-210" y="-76" width="420" height="20" rx="10" fill="#f5c518" />
+    <rect x="-70" y="120" width="140" height="22" rx="8" fill="#8f0b21" />
+  </g>
+
+  <!-- order ticket card -->
+  <g transform="translate(140,520)">
+    <rect x="0" y="0" width="330" height="96" rx="16" fill="#2c1711" stroke="#5a3228" stroke-width="1.5" />
+    <rect x="24" y="24" width="110" height="12" rx="6" fill="#f5c518" opacity="0.85" />
+    <rect x="24" y="52" width="180" height="20" rx="6" fill="#f6ece0" opacity="0.85" />
+    <text x="304" y="72" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="800" fill="#f5c518" text-anchor="end">₱</text>
+  </g>
+
+  <text x="140" y="395" font-family="Impact, Arial Narrow, Arial, sans-serif" font-size="96" font-weight="800" letter-spacing="2" fill="#f6ece0">OX BOWL</text>
+  <text x="142" y="440" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="600" fill="#c9b8a8">Resto &amp; Grill · Order for Pickup or Delivery</text>
+</svg>

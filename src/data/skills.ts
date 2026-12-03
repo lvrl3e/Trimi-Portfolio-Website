@@ -6,7 +6,7 @@ export interface SkillGroup {
 export const skillGroups: SkillGroup[] = [
   {
     title: "Frontend",
-    skills: ["React", "TypeScript", "JavaScript", "HTML", "CSS", "Tailwind CSS", "Vite"],
+    skills: ["React", "Next.js", "TypeScript", "JavaScript", "HTML", "CSS", "Tailwind CSS", "Vite"],
   },
   {
     title: "Backend",
@@ -14,7 +14,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     title: "Database",
-    skills: ["PostgreSQL", "SQLite"],
+    skills: ["PostgreSQL", "Supabase", "SQLite"],
   },
   {
     title: "Mobile",

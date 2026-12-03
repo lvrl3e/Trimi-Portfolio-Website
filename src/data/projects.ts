@@ -75,4 +75,13 @@ export const projects: Project[] = [
     liveUrl: "https://morrow-gilt.vercel.app",
     image: "/images/covers/morrow-cover.svg",
   },
+  {
+    name: "Ox Bowl",
+    description:
+      "A mobile-first online ordering site for Ox Bowl Resto & Grill — browse the menu, order for pickup or delivery, pay via QR, and track orders, with a login-gated admin dashboard for live orders, menu management, and settings.",
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL", "Zustand"],
+    githubUrl: "https://github.com/lvrl3e/ox-bowl",
+    liveUrl: "https://ox-bowl.vercel.app",
+    image: "/images/covers/ox-bowl-cover.svg",
+  },
 ];
