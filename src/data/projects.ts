@@ -17,7 +17,8 @@ export const projects: Project[] = [
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL", "Zustand"],
     featured: true,
     githubUrl: "https://github.com/lvrl3e/ox-bowl",
-    liveUrl: "https://ox-bowl.vercel.app",
+    liveUrl: "https://oxbowl.com",
+    liveLabel: "Visit Website",
     image: "/images/covers/ox-bowl-cover.svg",
   },
   {
