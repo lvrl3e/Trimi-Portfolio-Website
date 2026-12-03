@@ -11,14 +11,14 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    name: "Ghost City",
+    name: "Ox Bowl",
     description:
-      "An AI-powered urban simulation platform that visualizes traffic, mobility, disasters, and hypothetical city scenarios — helping users explore what could happen before it happens.",
-    tech: [],
+      "A mobile-first online ordering site for Ox Bowl Resto & Grill — browse the menu, order for pickup or delivery, pay via QR, and track orders, with a login-gated admin dashboard for live orders, menu management, and settings.",
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL", "Zustand"],
     featured: true,
-    githubUrl: "https://github.com/lvrl3e/ghost-city",
-    liveUrl: "https://ghost-city-ochre.vercel.app",
-    image: "/images/covers/ghost-city-cover.svg",
+    githubUrl: "https://github.com/lvrl3e/ox-bowl",
+    liveUrl: "https://ox-bowl.vercel.app",
+    image: "/images/covers/ox-bowl-cover.svg",
   },
   {
     name: "ManibelApp Admin Website",
@@ -40,13 +40,13 @@ export const projects: Project[] = [
     image: "/images/covers/manibelapp-mobile-cover.svg",
   },
   {
-    name: "Ox Bowl",
+    name: "Ghost City",
     description:
-      "A mobile-first online ordering site for Ox Bowl Resto & Grill — browse the menu, order for pickup or delivery, pay via QR, and track orders, with a login-gated admin dashboard for live orders, menu management, and settings.",
-    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL", "Zustand"],
-    githubUrl: "https://github.com/lvrl3e/ox-bowl",
-    liveUrl: "https://ox-bowl.vercel.app",
-    image: "/images/covers/ox-bowl-cover.svg",
+      "An AI-powered urban simulation platform that visualizes traffic, mobility, disasters, and hypothetical city scenarios — helping users explore what could happen before it happens.",
+    tech: [],
+    githubUrl: "https://github.com/lvrl3e/ghost-city",
+    liveUrl: "https://ghost-city-ochre.vercel.app",
+    image: "/images/covers/ghost-city-cover.svg",
   },
   {
     name: "GEXIS",
