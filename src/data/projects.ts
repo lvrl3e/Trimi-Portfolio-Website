@@ -21,15 +21,6 @@ export const projects: Project[] = [
     image: "/images/covers/ghost-city-cover.svg",
   },
   {
-    name: "GEXIS",
-    description:
-      "A professional options-market analytics dashboard for Gamma Exposure (GEX), dealer positioning, gamma walls, and market structure, with live data for select symbols.",
-    tech: ["React", "TypeScript", "Vite", "Tailwind CSS", "Node.js", "Express"],
-    githubUrl: "https://github.com/lvrl3e/gexis",
-    liveUrl: "https://gexis-two.vercel.app",
-    image: "/images/covers/gexis-cover.svg",
-  },
-  {
     name: "ManibelApp Admin Website",
     description:
       "Admin dashboard and management platform for ManibelApp, featuring authentication, maps, user management, monitoring, reports, and API integration.",
@@ -47,6 +38,24 @@ export const projects: Project[] = [
     liveUrl: "https://manibela.vercel.app",
     liveLabel: "Visit Website",
     image: "/images/covers/manibelapp-mobile-cover.svg",
+  },
+  {
+    name: "Ox Bowl",
+    description:
+      "A mobile-first online ordering site for Ox Bowl Resto & Grill — browse the menu, order for pickup or delivery, pay via QR, and track orders, with a login-gated admin dashboard for live orders, menu management, and settings.",
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL", "Zustand"],
+    githubUrl: "https://github.com/lvrl3e/ox-bowl",
+    liveUrl: "https://ox-bowl.vercel.app",
+    image: "/images/covers/ox-bowl-cover.svg",
+  },
+  {
+    name: "GEXIS",
+    description:
+      "A professional options-market analytics dashboard for Gamma Exposure (GEX), dealer positioning, gamma walls, and market structure, with live data for select symbols.",
+    tech: ["React", "TypeScript", "Vite", "Tailwind CSS", "Node.js", "Express"],
+    githubUrl: "https://github.com/lvrl3e/gexis",
+    liveUrl: "https://gexis-two.vercel.app",
+    image: "/images/covers/gexis-cover.svg",
   },
   {
     name: "P&Loom",
@@ -74,14 +83,5 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/lvrl3e/morrow",
     liveUrl: "https://morrow-gilt.vercel.app",
     image: "/images/covers/morrow-cover.svg",
-  },
-  {
-    name: "Ox Bowl",
-    description:
-      "A mobile-first online ordering site for Ox Bowl Resto & Grill — browse the menu, order for pickup or delivery, pay via QR, and track orders, with a login-gated admin dashboard for live orders, menu management, and settings.",
-    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL", "Zustand"],
-    githubUrl: "https://github.com/lvrl3e/ox-bowl",
-    liveUrl: "https://ox-bowl.vercel.app",
-    image: "/images/covers/ox-bowl-cover.svg",
   },
 ];
